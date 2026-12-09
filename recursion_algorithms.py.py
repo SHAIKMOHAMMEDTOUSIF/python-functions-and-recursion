@@ -29,7 +29,6 @@
 # result=recursive_sum(number)
 # print("sum",result)
 
-
 #3) recursive factorial
 
 def recursive_factorial(number):
