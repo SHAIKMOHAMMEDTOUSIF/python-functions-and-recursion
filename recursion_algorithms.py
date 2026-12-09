@@ -1,13 +1,13 @@
 # #1) countdown
 
-# def countdown(number):
-#     if number==0:
-#         return
-#     print(number)
+def countdown(number):
+    if number==0:
+        return
+    print(number)
 
-#     countdown(number-1)
-# number=int(input("enter the number :"))
-# countdown(number)
+    countdown(number-1)
+number=int(input("enter the number :"))
+countdown(number)
 # (or)
 # result=countdown(number)
 # print(result)
@@ -17,11 +17,11 @@
 
 #2)Recursive sum
 
-# def recursive_sum(number):
+def recursive_sum(number):
 
-#     if number==0:
-#         return 0
-#     return number + recursive_sum(number-1)
+    if number==0:
+        return 0
+    return number + recursive_sum(number-1)
         
 
 

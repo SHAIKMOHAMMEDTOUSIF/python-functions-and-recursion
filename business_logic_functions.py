@@ -1,11 +1,11 @@
 # #1) calculate annual salary
 
-# def calculate_salary(monthly_salary):
-#     annual_salary=monthly_salary*12
-#     return annual_salary
-# monthly_salary=int(input("enter your monthly salary :"))
-# annual_salary=calculate_salary(monthly_salary)
-# print("\nThe employee total annual salary is :",annual_salary)
+def calculate_salary(monthly_salary):
+    annual_salary=monthly_salary*12
+    return annual_salary
+monthly_salary=int(input("enter your monthly salary :"))
+annual_salary=calculate_salary(monthly_salary)
+print("\nThe employee total annual salary is :",annual_salary)
 
 
 
